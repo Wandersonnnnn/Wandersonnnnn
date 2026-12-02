@@ -64,6 +64,8 @@
 [![Scrum Foundation Professional Certification - SFPC™ !](https://images.credly.com/size/80x80/images/4e3d6f9f-55d7-4ea7-b0e6-f4d4ff543e22/image.png)](https://www.credly.com/badges/76c6c432-b450-4724-bc82-9ce8d162e295)
 [![Microsoft Certified: Azure Solutions Architect Expert](https://images.credly.com/size/80x80/images/eb5e8f44-5e90-4ab0-8a89-af323bc3b162/converted20260602-7-7bvjne.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
 [![Microsoft Certified: Azure Administrator Associate](https://images.credly.com/size/80x80/images/53dafa5e-9600-42f7-8aeb-81a3c33851f2/converted20260602-31-nurpdv.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
+[![GitHub Copilot](https://images.credly.com/size/80x80/images/b4494565-6f39-49f5-ba82-672644c55bf4/converted20261202-31-3p6x99.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
+[![GitHub Foundations](https://images.credly.com/size/80x80/images/5ade7aa2-5cef-4746-98ca-aef0acfad9e7/converted20261202-33-jswxia.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
 [![Microsoft Certified: Azure AI Fundamentals](https://images.credly.com/size/80x80/images/b0aec017-45ac-4b3d-80b7-12e0c710a3ca/converted20260602-30-cxz69n.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
 [![Certified ScrumMaster®](https://images.credly.com/size/80x80/images/8d1a4eb3-c058-40d0-bf7d-fbdfc7369912/badge-7227_cached_image_20260708-31-b9azcv.png)](https://www.credly.com/users/wanderson-silva-santos/badges)
 <!--END_SECTION:badges-->
