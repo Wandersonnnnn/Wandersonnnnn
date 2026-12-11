@@ -53,7 +53,7 @@
 ## 🎖️Certificates & Trainings
 
 <!--START_SECTION:badges-->
-[![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/80x80/images/0dc62494-dc94-469a-83af-e35309f27356/blob)](https://www.credly.com/badges/f1e02035-0006-4ed0-97e4-35ced1adf19e)
+[![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/80x80/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob)](https://www.credly.com/badges/f1e02035-0006-4ed0-97e4-35ced1adf19e)
 [![AWS Partner: Cloud Economics Essentials - Training Badge](https://images.credly.com/size/80x80/images/1ba189ae-4afb-4c3b-ae89-f3da3c054f05/blob)](https://www.credly.com/badges/ecf2c184-714f-42be-b802-2d21d19f27af)
 [![AWS Partner: Technical Accredited - Training Badge](https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob)](https://www.credly.com/badges/13592f4f-f336-4af8-9a16-3b746c6710aa)
 [![AWS Partner: Sales Accredited - Training Badge](https://images.credly.com/size/80x80/images/46ea4542-72a8-46a1-8d68-b72c4ca50820/blob)](https://www.credly.com/badges/6b13057e-70e9-4895-bb33-02f10f8898e1)
